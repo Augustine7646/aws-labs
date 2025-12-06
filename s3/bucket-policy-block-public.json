@@ -1,0 +1,6 @@
+{
+  "Version":"2012-10-17",
+  "Statement":[
+    {"Sid":"DenyPublicAcls","Effect":"Deny","Principal":"*","Action":["s3:PutBucketAcl","s3:PutObjectAcl"],"Resource":"*","Condition":{"Bool":{"aws:SecureTransport":"false"}}}
+  ]
+}
